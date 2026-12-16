@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jevvel Joke</string>
+    <string name="app_title">JEVVEL JOKE</string>
+    <string name="app_tagline">PLAN THE ROUTE · BEAT THE PALACE</string>
+    <string name="loading_the_court">LOADING THE COURT</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_rules">RULES</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_stats">STATS</string>
+    <string name="cta_clear">CLEAR</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_bell">BELL</string>
+    <string name="cta_resume">RESUME</string>
+
+    <string name="menu_no_record">NO RUN RECORDED YET</string>
+    <string name="menu_section_throne">HOW TO WIN THE THRONE</string>
+
+    <string name="stat_best_floor">BEST FLOOR</string>
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_cards_sealed">CARDS SEALED</string>
+    <string name="stat_torches">TORCHES</string>
+    <string name="stat_cards">CARDS</string>
+    <string name="stat_floor">FLOOR</string>
+    <string name="stat_floor_reached">FLOOR REACHED</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_runs">RUNS</string>
+
+    <string name="label_floor_value">FLOOR %1$d</string>
+    <string name="label_new_best">NEW BEST</string>
+    <string name="label_royal_decree">ROYAL DECREE %1$s</string>
+
+    <string name="game_hint">PRESS CHAMBERS TO PLAN A ROUTE</string>
+
+    <string name="status_plan">PLAN YOUR ROUTE</string>
+    <string name="status_ready">ROUTE READY</string>
+    <string name="status_moves">THE JESTER MOVES</string>
+    <string name="status_no_corridor">NO CORRIDOR THAT WAY</string>
+    <string name="status_claim">SEAL CLAIMED</string>
+    <string name="status_shift">PALACE SHIFT</string>
+    <string name="status_caught">CAUGHT</string>
+    <string name="status_throne">THE THRONE IS YOURS</string>
+    <string name="status_bell_pick">CHOOSE A CHAMBER FOR THE BELL</string>
+    <string name="status_bell_set">BELL IN PLACE</string>
+
+    <string name="suit_crown">CROWN</string>
+    <string name="suit_key">KEY</string>
+    <string name="suit_mask">MASK</string>
+    <string name="suit_streak">x%1$d</string>
+
+    <string name="end_out_of_torches">OUT OF TORCHES</string>
+    <string name="end_guards_closed">GUARDS CLOSED IN</string>
+    <string name="end_abandoned">THE COURT WAS LEFT</string>
+
+    <string name="quip_remember">THE COURT WILL REMEMBER THAT RUN.</string>
+    <string name="quip_map">EVEN A FOOL NEEDS A MAP.</string>
+    <string name="quip_walls">THE WALLS MOVED FASTER THAN YOU.</string>
+    <string name="quip_bells">YOUR BELLS WOKE THE WRONG HALL.</string>
+
+    <string name="pause_title">THE COURT WAITS</string>
+    <string name="pause_body">YOUR ROUTE IS HELD.</string>
+
+    <string name="rules_title">RULES</string>
+    <string name="rules_subtitle">THE EIGHT COURT LAWS</string>
+    <string name="rule_one">PRESS A CHAMBER AND THE JESTER PLANS A ROUTE TO IT.</string>
+    <string name="rule_two">ONE WAY CORRIDORS CARRY A BRASS CHEVRON.</string>
+    <string name="rule_three">SEND THE JESTER · EVERY STEP HE MAKES, THE GUARDS MAKE ONE TOO.</string>
+    <string name="rule_four">CLAIM SEALED CARDS · THREE SUITS: CROWN, KEY, MASK.</string>
+    <string name="rule_five">SAME SUIT IN A ROW MULTIPLIES THE SCORE.</string>
+    <string name="rule_six">AFTER EVERY RUN THE PALACE SHIFTS AND CORRIDORS CHANGE.</string>
+    <string name="rule_seven">RING A BELL TO LURE THE GUARDS AWAY FROM YOUR ROUTE.</string>
+    <string name="rule_eight">EACH RUN BURNS A TORCH · BEING CAUGHT BURNS TWO.</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_subtitle">HOW THE PALACE BEHAVES</string>
+    <string name="option_rumour">COURT RUMOUR</string>
+    <string name="option_rumour_detail">MARK THE CORRIDORS THAT MOVE NEXT</string>
+    <string name="option_guard_paths">GUARD PATHS</string>
+    <string name="option_guard_paths_detail">SHOW EACH PATROL LINE ON THE BOARD</string>
+    <string name="option_entry_floor">ENTRY FLOOR</string>
+    <string name="option_entry_floor_detail">THE FLOOR A FRESH RUN OPENS ON</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="state_bells_ready">BELLS READY</string>
+    <string name="state_bells_empty">NO BELLS LEFT</string>
+
+    <string name="stats_title">STATS</string>
+    <string name="stats_subtitle">THE COURT LEDGER</string>
+    <string name="stats_history">LAST FIVE FLOORS</string>
+    <string name="stats_empty">THE LEDGER IS EMPTY · WALK THE PALACE FIRST</string>
+
+    <string name="chamber_mirror_hall">MIRROR HALL</string>
+    <string name="chamber_velvet_stair">VELVET STAIR</string>
+    <string name="chamber_candle_vault">CANDLE VAULT</string>
+    <string name="chamber_wax_chapel">WAX CHAPEL</string>
+    <string name="chamber_amber_cellar">AMBER CELLAR</string>
+    <string name="chamber_ivory_landing">IVORY LANDING</string>
+    <string name="chamber_crimson_salon">CRIMSON SALON</string>
+    <string name="chamber_brass_rotunda">BRASS ROTUNDA</string>
+    <string name="chamber_lacquer_wing">LACQUER WING</string>
+    <string name="chamber_mask_antechamber">MASK ANTECHAMBER</string>
+    <string name="chamber_silver_alcove">SILVER ALCOVE</string>
+    <string name="chamber_throne_approach">THRONE APPROACH</string>
+
+    <string name="cd_emblem">COURT EMBLEM</string>
+    <string name="cd_pause">PAUSE</string>
+    <string name="cd_torches">TORCHES LEFT</string>
+    <string name="cd_jester">THE JESTER</string>
+    <string name="cd_guard">PALACE GUARD</string>
+    <string name="cd_sealed_card">SEALED CARD</string>
+    <string name="cd_throne">THE THRONE</string>
+    <string name="cd_bell_marker">THROWN BELL</string>
+    <string name="cd_lower_floor">LOWER FLOOR</string>
+    <string name="cd_raise_floor">RAISE FLOOR</string>
+</resources>
